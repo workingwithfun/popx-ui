@@ -19,7 +19,7 @@ body {
 
 /* App wrapper */
 .app-container {
-height: 120vh;
+height:150vh;
   display: flex;
   justify-content: center;
   align-items: center;
